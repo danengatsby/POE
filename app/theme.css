@@ -1,0 +1,47 @@
+/* === THEME (replace with EXACT values) ===
+   1) Replace the @import with your exact Google Fonts URL(s).
+   2) Set the CSS variables to your exact HEX/RGB values.
+*/
+
+/* Example: Uncomment and replace with your exact fonts (Google Fonts):
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+*/
+
+:root {
+  /* Colors (replace with exact values from reference site) */
+  --color-bg: #ffffff;
+  --color-fg: #0f172a;
+  --color-muted: #64748b;
+  --color-border: #e5e7eb;
+  --color-accent: #6d28d9;   /* primary button / links */
+  --color-accent-foreground: #ffffff;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f172a;
+
+  /* Radii */
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  /* Fonts (set to your exact ones) */
+  --font-heading: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  --font-body: "Inter", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+html, body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
+
+/* Utility bindings so Tailwind classes inherit the theme */
+.card { background: var(--color-card); color: var(--color-card-foreground); border-color: var(--color-border); }
+.btn { background: var(--color-accent); color: var(--color-accent-foreground); border-color: var(--color-accent); }
+.btn:hover { filter: brightness(0.95); }
+.badge { border-color: var(--color-border); }
+.input { border-color: var(--color-border); }
+nav, .border-b { border-color: var(--color-border); }
+a { color: var(--color-accent); }

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--fg));
+  background: rgb(var(--bg));
+}
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+.card { @apply rounded-2xl shadow-md p-4 bg-white; }
+.btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 shadow-sm border; }
+.input { @apply border rounded-xl px-3 py-2 w-full; }
+.label { @apply text-sm text-slate-600; }
+.badge { @apply inline-flex items-center px-2 py-1 text-xs rounded-lg border; }
+textarea { @apply resize-vertical; }
